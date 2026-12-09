@@ -1,0 +1,413 @@
+/* ==========================================================================
+   jaye.cc — one stylesheet, no build step.
+
+   1. Tokens          5. Hand-drawn frames (sk / chip / hd / hd-t / hd-b)
+   2. Base            6. Small components (buttons, placeholders, cards)
+   3. Layout          7. Page sections (home, things, thoughts, about)
+   4. Type            8. Blog posts
+   ========================================================================== */
+
+/* 1. Tokens ---------------------------------------------------------------- */
+:root {
+  --paper: #fbfaf6;
+  --ink: #1a1a1a;
+  --ink-soft: #3d3d3d;
+  --muted: #4a4a4a;
+  --highlight: #fff1a8;
+  --slot: #f1efe9;
+
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --font-hand: "Patrick Hand", cursive;
+}
+
+/* 2. Base ------------------------------------------------------------------ */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, p, ul, ol, figure, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; }
+svg { vertical-align: middle; }
+
+a { color: var(--ink); }
+a:hover { color: #555; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+  z-index: 10;
+  padding: 8px 16px;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+}
+.skip-link:focus { left: 16px; }
+
+/* 3. Layout ---------------------------------------------------------------- */
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+@media (min-width: 640px) { .wrap { padding: 0 32px; } }
+
+main.wrap { padding-bottom: 64px; }
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 28px;
+}
+.logo { font-family: var(--font-hand); font-size: 34px; text-decoration: none; }
+.site-nav { margin-right: -14px; }
+
+.nav-link {
+  display: inline-block;
+  padding: 10px 14px;
+  font-family: var(--font-hand);
+  font-size: 23px;
+  text-decoration: none;
+}
+.nav-link[aria-current="page"] {
+  text-decoration: underline wavy;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 24px;
+  padding-bottom: 40px;
+  font-family: var(--font-hand);
+  font-size: 20px;
+}
+.site-footer nav { margin: 0 -14px; }
+.site-footer .nav-link { font-size: 20px; }
+
+.section { padding: 24px 0 56px; }
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.cards { display: flex; flex-wrap: wrap; gap: 28px; }
+.cards > * { flex: 1 1 280px; min-width: 0; }
+
+/* 4. Type ------------------------------------------------------------------ */
+.hand { font-family: var(--font-hand); font-weight: 400; }
+
+.title {
+  font-family: var(--font-hand);
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 1.05;
+}
+@media (min-width: 640px) { .title { font-size: 68px; } }
+
+.h2 { font-family: var(--font-hand); font-weight: 400; font-size: 42px; line-height: 1.2; }
+.h2-big { font-size: 48px; }
+
+.lede { font-size: 21px; line-height: 1.625; }
+.body-lg { font-size: 19px; line-height: 1.65; color: var(--ink-soft); }
+.text { font-size: 17px; line-height: 1.6; color: var(--ink-soft); }
+.blurb { font-size: 16px; line-height: 1.55; color: var(--ink-soft); }
+.small { font-size: 15px; color: var(--muted); }
+.muted { color: var(--muted); }
+.note { font-family: var(--font-hand); font-size: 22px; }
+a.note { font-size: 24px; text-decoration: none; padding: 10px 0; }
+.intro { font-size: 18px; color: var(--ink-soft); margin-bottom: 28px; }
+
+/* 5. Hand-drawn frames -------------------------------------------------------
+   The real CSS border stays (for layout) but turns invisible; the line you see
+   is a hand-drawn SVG stroke (assets/img/frame-*.svg) laid over it as a
+   border-image, so corners stay round and edges bow gently at any size.
+
+     .sk / .chip / .hd   full frame
+     .hd-t / .hd-b       a single line on the top / bottom edge
+     .dots               dotted version of either
+
+   Fill a frame with --fill instead of a background, e.g. style="--fill:#fff".
+   -------------------------------------------------------------------------- */
+.sk { border: 2px solid var(--ink); border-radius: 18px 22px 20px 24px; }
+.hd { border: 2px solid var(--ink); border-radius: 24px; }
+.hd-t { border-top: 2px solid var(--ink); }
+.hd-b { border-bottom: 2px solid var(--ink); }
+.dots { border-style: dotted; }
+
+.sk, .chip, .hd, .hd-t, .hd-b {
+  position: relative;
+  isolation: isolate;
+  border-color: transparent !important;
+}
+.sk, .chip, .hd { background-color: transparent !important; }
+
+.sk::before, .chip::before, .hd::before,
+.hd-t::before, .hd-b::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border: 0 solid transparent;
+  border-image: url("../img/frame-a.svg") 40 stretch;
+  pointer-events: none;
+}
+.sk::before, .chip::before, .hd::before { inset: -4px; border-width: 20px; }
+.hd-t::before { left: 0; right: 0; top: -4px; border-top-width: 20px; }
+.hd-b::before { left: 0; right: 0; bottom: -4px; border-bottom-width: 20px; }
+
+.hd-t::before, .hd-b::before { border-image-source: url("../img/rule-a.svg"); }
+.sk:nth-child(2n)::before, .hd:nth-child(2n)::before { border-image-source: url("../img/frame-b.svg"); }
+.hd-t:nth-child(2n)::before, .hd-b:nth-child(2n)::before { border-image-source: url("../img/rule-b.svg"); }
+.dots::before {
+  border-image-source: url("../img/frame-dots.svg") !important;
+  border-image-repeat: round;
+}
+.hd-t.dots::before, .hd-b.dots::before { border-image-source: url("../img/rule-dots.svg") !important; }
+
+/* Fill, sitting just inside the drawn line */
+.sk::after, .chip::after, .hd::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: -2;
+  border-radius: 16px;
+  background: var(--fill, transparent);
+  pointer-events: none;
+}
+
+/* 6. Small components ------------------------------------------------------ */
+.chip {
+  align-self: flex-start;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 2px 12px;
+  font-family: var(--font-hand);
+  font-size: 19px;
+}
+
+/* Contact buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-family: var(--font-hand);
+  font-size: 21px;
+  text-decoration: none;
+  --fill: #fff;
+}
+.btn-row { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* Visible "fill me in" placeholder */
+.ph { background: var(--highlight); padding: 1px 6px; font-style: italic; }
+
+/* Grey box where a picture will go */
+.slot {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  color: var(--muted);
+  background: var(--slot);
+  --fill: var(--slot);
+}
+.slot.sk { background: none; }
+.rounded { border-radius: 8px; overflow: hidden; }
+.framed-img img { width: 100%; object-fit: cover; border-radius: inherit; }
+
+.inline-links { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 15px; }
+
+/* Tiny wobble on hover, only if the visitor is OK with motion */
+.wob { transition: transform .2s; }
+@media (prefers-reduced-motion: no-preference) {
+  .wob:hover { transform: rotate(-1.2deg); }
+}
+
+/* 7. Page sections --------------------------------------------------------- */
+
+/* Home: hero */
+.hero { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding: 64px 0 48px; }
+.hero-text { flex: 999 1 480px; min-width: 0; }
+.hero-text .title { margin-bottom: 24px; }
+.hero-text .lede { margin-bottom: 16px; }
+.hero-text .body-lg { margin-bottom: 16px; }
+.hero-text .body-lg:last-of-type { margin-bottom: 20px; }
+.welcome { display: inline-block; font-family: var(--font-hand); font-size: 26px; transform: rotate(-1.5deg); }
+.wave-hand { display: inline; }
+.hero-art { flex: 1 1 360px; display: flex; justify-content: center; }
+.hero-art svg { width: 100%; max-width: 440px; }
+
+/* Home: three things (Venn) */
+.three-sub { font-family: var(--font-hand); font-size: 22px; color: var(--ink-soft); margin-bottom: 32px; }
+.venn { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
+.venn-art { flex: 1 1 380px; width: 100%; max-width: 480px; }
+.venn-legend { flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
+.legend-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.legend-head h3 { font-size: 21px; }
+.legend-line { flex-shrink: 0; }
+
+/* Home: featured cards */
+.card { display: flex; flex-direction: column; gap: 12px; }
+.card h3 { font-size: 21px; }
+.card .text { line-height: 1.55; }
+
+/* Home: currently curious */
+.curious {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: center;
+  padding: 24px 28px;
+  border-radius: 14px;
+}
+.curious h2 { font-family: var(--font-hand); font-weight: 400; font-size: 30px; }
+.curious p { flex: 1 1 360px; font-size: 19px; }
+
+/* Home: say hi */
+.say-hi { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; padding-bottom: 72px; }
+.say-hi-text { flex: 999 1 460px; min-width: 0; }
+.say-hi-text .h2 { margin-bottom: 16px; }
+.say-hi-text .body-lg { margin-bottom: 12px; }
+.say-hi-text .body-lg:last-of-type { margin-bottom: 24px; }
+.say-hi > svg { flex-shrink: 0; }
+
+/* Page intros (Things, Thoughts, About) */
+.page-intro { padding: 56px 0 32px; }
+.page-intro .title { margin-bottom: 16px; }
+.page-intro .lede { max-width: 640px; }
+
+/* Things */
+.jump { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.jump a {
+  display: inline-block;
+  padding: 10px 18px;
+  font-family: var(--font-hand);
+  font-size: 21px;
+  text-decoration: none;
+  --fill: #fff;
+}
+.kind { padding: 32px 0; scroll-margin-top: 24px; }
+.kind-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 16px; margin-bottom: 20px; }
+.kind-head span { font-size: 17px; color: var(--muted); }
+
+.talks { display: flex; flex-wrap: wrap; gap: 28px; }
+.talk { flex: 1 1 440px; display: flex; flex-wrap: wrap; gap: 20px; padding: 20px; --fill: #fff; }
+.talk-thumb { flex: 0 0 180px; }
+.talk-body { flex: 1 1 200px; display: flex; flex-direction: column; gap: 8px; }
+.talk h3, .made h3 { font-size: 20px; }
+
+.made { display: flex; flex-direction: column; gap: 10px; }
+
+.timeline-row { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 4px; }
+.timeline-row .when { flex: 0 0 120px; font-family: var(--font-hand); font-size: 21px; }
+.timeline-row .what { flex: 1 1 420px; min-width: 0; }
+.timeline-row h3 { font-size: 20px; margin-bottom: 6px; }
+.timeline-row .row-links { align-self: center; }
+
+.grow { display: flex; flex-direction: column; gap: 10px; padding: 24px; --fill: #fff; }
+.grow h3 { font-family: var(--font-hand); font-weight: 400; font-size: 28px; }
+
+.closing { font-family: var(--font-hand); font-size: 22px; padding-top: 24px; }
+
+/* Thoughts */
+.post-list { margin-bottom: 56px; }
+.post-row { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 24px 0; }
+.post-row time { flex: 0 0 140px; font-family: var(--font-hand); font-size: 21px; }
+.post-row > div { flex: 1 1 420px; min-width: 0; }
+.post-row h2 { font-size: 22px; margin-bottom: 6px; }
+.post-row p { font-size: 17px; line-height: 1.625; color: var(--ink-soft); }
+
+.stove { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding: 48px 24px; --fill: #fff; }
+@media (min-width: 640px) { .stove { padding: 48px 40px; } }
+.stove > svg { flex-shrink: 0; }
+.stove-text { flex: 1 1 380px; min-width: 0; }
+.stove-empty { font-family: var(--font-hand); font-size: 40px; line-height: 1.25; margin-bottom: 12px; }
+.stove-empty + p { font-size: 20px; line-height: 1.625; color: var(--ink-soft); margin-bottom: 24px; }
+.stove-label { font-family: var(--font-hand); font-size: 22px; margin-bottom: 8px; }
+.stove ul { list-style: disc; padding-left: 22px; font-size: 18px; line-height: 1.8; color: var(--ink-soft); }
+.nudge { font-family: var(--font-hand); font-size: 22px; margin-top: 32px; transform: rotate(-1deg); }
+
+/* About */
+.about-intro { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; padding: 56px 0 40px; }
+.about-text { flex: 999 1 480px; min-width: 0; }
+.about-text .title { margin-bottom: 16px; }
+.about-text .lede { margin-bottom: 32px; }
+.about-text .body-lg { line-height: 1.7; margin-bottom: 20px; }
+.about-text .body-lg:last-child { margin-bottom: 0; }
+.about-photo { flex: 1 1 300px; }
+.portrait { aspect-ratio: 4 / 5; }
+
+.photo-row { display: flex; flex-wrap: wrap; gap: 24px; padding-bottom: 48px; }
+.photo-row > * { flex: 1 1 280px; min-width: 0; }
+.photo-4x3 { aspect-ratio: 4 / 3; }
+
+.facts-row { display: flex; flex-wrap: wrap; gap: 48px; padding: 24px 0 48px; }
+.facts { flex: 1 1 420px; min-width: 0; }
+.facts .h2 { font-size: 40px; margin-bottom: 20px; }
+.facts ul { display: flex; flex-direction: column; gap: 16px; font-size: 18px; line-height: 1.55; }
+.facts li { display: flex; gap: 14px; }
+.facts li svg { flex-shrink: 0; }
+
+.ask-box { flex: 1 1 360px; align-self: flex-start; padding: 28px; --fill: #fff; }
+.ask-box h2 { font-family: var(--font-hand); font-weight: 400; font-size: 34px; margin-bottom: 6px; }
+.ask-box p { font-size: 16px; color: var(--muted); margin-bottom: 16px; }
+.ask-list { display: flex; flex-wrap: wrap; gap: 10px; }
+.ask-list li { padding: 6px 16px; font-family: var(--font-hand); font-size: 20px; --fill: #fff; }
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 40px;
+  scroll-margin-top: 24px;
+}
+.contact-text { flex: 1 1 420px; }
+.contact-text .h2 { font-size: 40px; margin-bottom: 10px; }
+.contact-text p { font-size: 19px; line-height: 1.625; color: var(--ink-soft); }
+
+/* 8. Blog posts ------------------------------------------------------------ */
+.post { max-width: 720px; margin: 0 auto; padding-top: 56px; }
+.post .back { font-family: var(--font-hand); font-size: 21px; text-decoration: none; }
+.post-title { font-family: var(--font-hand); font-weight: 400; font-size: 52px; line-height: 1.05; margin: 8px 0 12px; }
+@media (min-width: 640px) { .post-title { font-size: 60px; } }
+.post-date { color: var(--muted); margin-bottom: 40px; }
+.post-end { margin: 56px 0 24px; }
+.post-cta { font-family: var(--font-hand); font-size: 24px; }
+
+.prose { font-size: 18px; line-height: 1.75; color: var(--ink-soft); }
+.prose > * + * { margin-top: 1.2em; }
+.prose h2, .prose h3 { font-family: var(--font-hand); font-weight: 400; color: var(--ink); line-height: 1.2; margin-top: 1.6em; }
+.prose h2 { font-size: 36px; }
+.prose h3 { font-size: 28px; }
+.prose strong { color: var(--ink); }
+.prose ul { list-style: disc; padding-left: 1.4em; }
+.prose ol { list-style: decimal; padding-left: 1.4em; }
+.prose li + li { margin-top: .4em; }
+.prose blockquote { font-family: var(--font-hand); font-size: 24px; line-height: 1.4; color: var(--ink); padding-left: 1em; }
+.prose code { background: var(--slot); border-radius: 4px; padding: 1px 5px; font-size: .9em; }
+.prose pre { background: var(--slot); border-radius: 12px; padding: 16px; overflow-x: auto; font-size: 15px; line-height: 1.6; }
+.prose pre code { background: none; padding: 0; }
+.prose img { border-radius: 12px; }
+.prose hr {
+  height: 0;
+  border: 0;
+  border-top: 20px solid transparent;
+  border-image: url("../img/rule-a.svg") 40 0 0 0 / 20px 0 0 0 stretch;
+  margin: 2.4em 0;
+}

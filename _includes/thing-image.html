@@ -1,0 +1,11 @@
+{% comment %}
+  Shows an entry's image, or a grey "add a picture" box if it has none.
+  Params: thing, ratio (e.g. "16/10"), label, class ("sk" draws a hand-drawn frame)
+{% endcomment %}
+{% if include.thing.image %}
+<div class="framed-img {{ include.class }}">
+  <img src="{{ include.thing.image | relative_url }}" alt="{{ include.thing.image_alt | default: '' }}" loading="lazy" style="aspect-ratio: {{ include.ratio }}">
+</div>
+{% else %}
+<div class="slot {{ include.class }}" style="aspect-ratio: {{ include.ratio }}">{{ include.label }}</div>
+{% endif %}

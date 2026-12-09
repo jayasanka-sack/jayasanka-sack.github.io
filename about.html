@@ -1,0 +1,76 @@
+---
+layout: default
+title: About
+permalink: /about/
+description: A little more about the person behind this website.
+# Optional photos. Put files in /assets/images/ and fill these in.
+photo: ""            # e.g. /assets/images/jaye.jpg
+photo_alt: "Jaye"
+farm_photos:
+  - { label: Rubber trees, src: "", alt: "" }
+  - { label: Cinnamon, src: "", alt: "" }
+  - { label: The bees, src: "", alt: "" }
+ask_me_about:
+  - open source
+  - building communities
+  - filmmaking tricks
+  - cameras & sound
+  - psychology
+  - rubber & cinnamon
+  - beekeeping
+  - travel stories
+  - whatever I'm learning right now
+---
+<section class="about-intro">
+  <div class="about-text">
+    <h1 class="title">About</h1>
+    <p class="lede">A little more about the person behind this website.</p>
+    <p class="body-lg">I'm Jaye, a software engineer based in Sri Lanka. My work has taken me deep into open-source healthcare technology and the communities that make it possible. I enjoy building software, but what keeps me interested is the mix of people, ideas, and problems that come together around it.</p>
+    <p class="body-lg">I'm curious about a lot of things outside software too. I like filmmaking, photography, public speaking, learning about psychology, and figuring out the mechanics behind everyday experiences. Sometimes a small question turns into a whole afternoon of experimenting.</p>
+    <p class="body-lg">And then there's the farm. I have a rubber farm, grow cinnamon, and keep bees. It's a different kind of problem-solving, and I enjoy having that part of life alongside my work on computers.</p>
+  </div>
+  <figure class="about-photo">
+    {% if page.photo != "" %}
+    <div class="framed-img sk"><img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt }}" class="portrait"></div>
+    {% else %}
+    <div class="slot sk portrait">Photo of Jaye</div>
+    {% endif %}
+  </figure>
+</section>
+
+<section aria-label="Farm photos" class="photo-row">
+  {% for p in page.farm_photos %}
+  {% if p.src != "" %}
+  <div class="framed-img sk"><img src="{{ p.src | relative_url }}" alt="{{ p.alt }}" class="photo-4x3" loading="lazy"></div>
+  {% else %}
+  <div class="slot sk photo-4x3">{{ p.label }}</div>
+  {% endif %}
+  {% endfor %}
+</section>
+
+<section aria-labelledby="facts" class="facts-row">
+  <div class="facts">
+    <h2 id="facts" class="h2">Some completely unrelated facts</h2>
+    <ul>
+      <li><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><g filter="url(#rough-s)" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v22M4 8l20 12M4 20L24 8M11 5l3 3 3-3M11 23l3-3 3 3"/></g></svg>I get ridiculously excited about snow.</li>
+      <li><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><g filter="url(#rough-s)" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="9" r="6"/><path d="M2 26h24M8 20c2 2 10 2 12 0" stroke-dasharray="2 3"/></g></svg>I've been learning motion design, including how to make a bouncing shape look believable.</li>
+      <li><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><g filter="url(#rough-s)" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14c4-10 8 10 12 0s6-8 10 0"/></g></svg>Conversations have a habit of wandering into unexpected subjects.</li>
+      <li><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><g filter="url(#rough-s)" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="5"/><path d="M14 3v4M14 21v4M3 14h4M21 14h4M6 6l3 3M19 19l3 3M6 22l3-3M19 9l3-3"/></g></svg>I like figuring out how things work, even when there's no practical reason to.</li>
+    </ul>
+  </div>
+  <div class="ask-box sk">
+    <h2>Ask me about&#8230;</h2>
+    <p>good places to start a conversation</p>
+    <ul class="ask-list">
+      {% for topic in page.ask_me_about %}<li class="hd">{{ topic }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section id="say-hello" aria-labelledby="contact" class="contact hd-t">
+  <div class="contact-text">
+    <h2 id="contact" class="h2">Say hello</h2>
+    <p>If any of that made you want to ask a question, that's exactly the point. Come say hi.</p>
+  </div>
+  {% include contact-links.html %}
+</section>

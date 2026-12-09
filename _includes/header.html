@@ -1,0 +1,9 @@
+<header class="wrap site-header">
+  <a href="{{ '/' | relative_url }}" class="logo">jaye.</a>
+  <nav aria-label="Main" class="site-nav">
+    <a class="nav-link" href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
+    <a class="nav-link" href="{{ '/things/' | relative_url }}" {% if page.url == '/things/' %}aria-current="page"{% endif %}>Things</a>
+    <a class="nav-link" href="{{ '/thoughts/' | relative_url }}" {% if page.url contains '/thoughts/' %}aria-current="page"{% endif %}>Thoughts</a>
+    <a class="nav-link" href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
+  </nav>
+</header>

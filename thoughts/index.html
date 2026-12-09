@@ -1,0 +1,47 @@
+---
+layout: default
+title: Thoughts
+permalink: /thoughts/
+description: Sometimes I write things down before they turn into two-hour conversations.
+# Ideas that aren't posts yet. Remove one when it becomes a post.
+brewing:
+  - Open source is about people, not just code.
+  - Trust, identity, and accountability in open-source communities.
+  - Why figuring out how things work is so much fun.
+  - What makes a good conversation?
+  - The psychology of storytelling and visual perception.
+---
+<section class="page-intro">
+  <h1 class="title">Thoughts</h1>
+  <p class="lede">Sometimes I write things down before they turn into two-hour conversations.</p>
+</section>
+
+{% if site.posts.size > 0 %}
+<section aria-label="Posts" class="post-list hd-t">
+  {% for post in site.posts %}
+  <article class="post-row hd-b dots">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+    <div>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
+
+<section aria-label="{% if site.posts.size > 0 %}Coming up{% else %}Posts{% endif %}" class="stove sk">
+  {% include doodles/teapot.html %}
+  <div class="stove-text">
+    {% if site.posts.size == 0 %}
+    <p class="stove-empty">Nothing here yet.</p>
+    <p>I've got a few thoughts brewing.</p>
+    {% endif %}
+    <p class="stove-label">currently on the stove:</p>
+    <ul>
+      {% for idea in page.brewing %}<li>{{ idea }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<p class="nudge">Want one of these sooner? <a href="{{ '/about/' | relative_url }}#say-hello">Nudge me</a> and we can just talk about it instead.</p>

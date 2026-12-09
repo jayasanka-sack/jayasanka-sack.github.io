@@ -1,0 +1,7 @@
+{% if include.thing.links %}
+<p class="inline-links">
+  {% for l in include.thing.links %}
+    {% if l.url and l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% else %}<span class="ph">[{{ l.label }}]</span>{% endif %}
+  {% endfor %}
+</p>
+{% endif %}

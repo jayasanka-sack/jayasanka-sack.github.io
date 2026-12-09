@@ -1,0 +1,93 @@
+---
+layout: default
+title: Things
+permalink: /things/
+description: Some things I've built, talked about, filmed, grown, or just tried because I was curious.
+---
+{% assign t = site.data.things %}
+<section class="page-intro">
+  <h1 class="title">Things</h1>
+  <p class="lede">Some things I've built, talked about, filmed, grown, or just tried because I was curious.</p>
+  <nav aria-label="Kinds of things" class="jump">
+    <a class="hd" href="#talked">Talked</a>
+    <a class="hd" href="#made">Made</a>
+    <a class="hd" href="#built">Built</a>
+    <a class="hd" href="#growing">Growing</a>
+  </nav>
+</section>
+
+<section id="talked" aria-labelledby="h-talked" class="kind">
+  <div class="kind-head">
+    <h2 id="h-talked" class="h2">Talked</h2>
+    <span>talks, workshops, panels, community presentations</span>
+  </div>
+  <div class="talks">
+    {% for thing in t.talked %}
+    <article class="talk sk">
+      <div class="talk-thumb">{% include thing-image.html thing=thing ratio="16/10" label="Thumbnail" class="rounded" %}</div>
+      <div class="talk-body">
+        <h3>{% if thing.todo %}<span class="ph">{{ thing.title }}</span>{% else %}{{ thing.title }}{% endif %}</h3>
+        {% if thing.meta %}<p class="small"><span class="{% if thing.todo %}ph{% endif %}">{{ thing.meta }}</span></p>{% endif %}
+        <p class="blurb">{{ thing.blurb }}</p>
+        {% include thing-links.html thing=thing %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="made" aria-labelledby="h-made" class="kind">
+  <div class="kind-head">
+    <h2 id="h-made" class="h2">Made</h2>
+    <span>videos, podcasts, films, motion-design experiments</span>
+  </div>
+  <div class="cards">
+    {% for thing in t.made %}
+    <article class="made">
+      {% include thing-image.html thing=thing ratio="16/9" label="Video still" class="sk" %}
+      {% if thing.kind %}<span class="chip">{{ thing.kind }}</span>{% endif %}
+      <h3>{% if thing.todo %}<span class="ph">{{ thing.title }}</span>{% else %}{{ thing.title }}{% endif %}</h3>
+      <p class="blurb">{{ thing.blurb }}</p>
+      {% include thing-links.html thing=thing %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="built" aria-labelledby="h-built" class="kind">
+  <div class="kind-head">
+    <h2 id="h-built" class="h2">Built / Helped build</h2>
+    <span>almost always with a lot of other people</span>
+  </div>
+  <div class="hd-t">
+    {% for thing in t.built %}
+    <article class="timeline-row hd-b dots">
+      <span class="when">{% if thing.meta contains "[" %}<span class="ph">{{ thing.meta }}</span>{% else %}{{ thing.meta }}{% endif %}</span>
+      <div class="what">
+        <h3>{% if thing.todo %}<span class="ph">{{ thing.title }}</span>{% else %}{{ thing.title }}{% endif %}</h3>
+        <p class="blurb">{{ thing.blurb }}</p>
+      </div>
+      <div class="row-links">{% include thing-links.html thing=thing %}</div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="growing" aria-labelledby="h-growing" class="kind">
+  <div class="kind-head">
+    <h2 id="h-growing" class="h2">Growing / Trying</h2>
+    <span>away from the keyboard</span>
+  </div>
+  <div class="cards">
+    {% for thing in t.growing %}
+    <article class="grow sk">
+      {% if thing.image %}{% include thing-image.html thing=thing ratio="4/3" class="rounded" %}{% endif %}
+      <h3>{{ thing.title }}</h3>
+      <p class="blurb">{{ thing.blurb }}</p>
+      {% include thing-links.html thing=thing %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<p class="closing">Want to talk about any of these? <a href="{{ '/about/' | relative_url }}#say-hello">Say hi</a>.</p>

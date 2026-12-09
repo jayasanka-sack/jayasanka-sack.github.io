@@ -1,0 +1,5 @@
+<ul class="btn-row">
+  {% for link in site.links %}
+  <li><a class="btn sk wob" href="{{ link.url | relative_url }}">{{ link.label }}</a></li>
+  {% endfor %}
+</ul>

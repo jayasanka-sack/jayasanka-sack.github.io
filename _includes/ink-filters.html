@@ -1,0 +1,5 @@
+{% comment %}
+  "Ink wobble" filters for the doodles. A drawing opts in with
+  filter="url(#rough)" (big drawings) or filter="url(#rough-s)" (small icons).
+{% endcomment %}
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden"><defs><filter id="rough" color-interpolation-filters="sRGB" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="1" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="0.45"/></filter><filter id="rough-s" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" x="-20" y="-20" width="120" height="120"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="0.45"/></filter></defs></svg>

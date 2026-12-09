@@ -1,11 +1,74 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh" content="0; url=https://www.linkedin.com/in/jaye-cc/">
-    <title>Redirecting...</title>
-</head>
-<body>
-</body>
-</html>
+---
+layout: default
+---
+<section class="hero">
+  <div class="hero-text">
+    <h1 class="title">Oh hey, I'm Jaye!
+      <svg width="56" height="44" viewBox="0 0 56 44" aria-hidden="true" class="wave-hand"><g filter="url(#rough-s)" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 40c-6-8-8-18-4-24 2-3 6-2 6 2l1 6M20 24l2-16c1-4 6-4 6 0l-1 14M27 20l2-12c1-4 6-3 6 1l-2 13M33 22l3-8c2-4 6-2 5 2l-4 16c-2 6-8 10-14 8"/><path d="M44 6l5-4M47 12l7-2M45 1l1-1"/></g></svg>
+    </h1>
+    <p class="lede">I'm a software engineer from Sri Lanka who gets <em>ridiculously</em> excited about learning new things.</p>
+    <p class="body-lg">I spend most of my working hours building open-source software and helping communities grow. Outside of that, I'm usually exploring something completely unrelated, from filmmaking and psychology to photography, motion design, or whatever rabbit hole I've fallen into lately.</p>
+    <p class="body-lg">I like figuring out how things work, but I'm even more interested in the people behind them.</p>
+    <p class="welcome">Welcome to my little corner of the internet! &#8595;</p>
+  </div>
+  <figure class="hero-art">
+    {% include doodles/hero.html %}
+  </figure>
+</section>
+
+<section aria-labelledby="three" class="section">
+  <h2 id="three" class="h2">Three things I spend time on</h2>
+  <p class="three-sub">(a very scientific diagram)</p>
+  <div class="venn">
+    {% include doodles/venn.html %}
+    <div class="venn-legend">
+      <div>
+        <div class="legend-head">{% include doodles/line.html style="solid" %}<h3>Building things (and communities)</h3></div>
+        <p class="text">I work with OpenMRS, an open-source project that helps improve healthcare around the world. A lot of my work involves software engineering, but increasingly it's about people, collaboration, and helping communities thrive.</p>
+      </div>
+      <div>
+        <div class="legend-head">{% include doodles/line.html style="dashed" %}<h3>Making things and sharing ideas</h3></div>
+        <p class="text">I enjoy public speaking, filmmaking, photography, and experimenting with ways to tell stories. Sometimes that means speaking at an event, recording a video, or spending hours figuring out why a tiny animation doesn't look quite right.</p>
+      </div>
+      <div>
+        <div class="legend-head">{% include doodles/line.html style="dotted" %}<h3>Growing things, literally</h3></div>
+        <p class="text">When I'm away from my computer, there's a good chance I'm doing something on the farm. I have a rubber farm, grow cinnamon, and recently got into beekeeping. It's a completely different world from writing code, and I love that.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--{% assign t = site.data.things %}-->
+<!--{% assign featured_built = t.built | where: "featured", true %}-->
+<!--{% assign featured_talked = t.talked | where: "featured", true %}-->
+<!--{% assign featured_made = t.made | where: "featured", true %}-->
+<!--<section aria-labelledby="sel" class="section">-->
+<!--  <div class="section-head">-->
+<!--    <h2 id="sel" class="h2">Selected things</h2>-->
+<!--    <a href="{{ '/things/' | relative_url }}" class="note">See all the things &#8594;</a>-->
+<!--  </div>-->
+<!--  <p class="intro">A little collection of things I've built, talked about, filmed, or experimented with.</p>-->
+<!--  <div class="cards">-->
+<!--    {% for thing in featured_built %}{% include featured-card.html thing=thing label="Helped build" image_label="Project picture" %}{% endfor %}-->
+<!--    {% for thing in featured_talked %}{% include featured-card.html thing=thing label="Talked" image_label="Talk thumbnail" %}{% endfor %}-->
+<!--    {% for thing in featured_made %}{% include featured-card.html thing=thing label="Made" image_label="Video still" %}{% endfor %}-->
+<!--  </div>-->
+<!--</section>-->
+
+<section aria-labelledby="cur" class="section">
+  <div class="curious hd dots">
+    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><g filter="url(#rough-s)" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="17" r="11"/><path d="M25 25l11 11"/></g></svg>
+    <h2 id="cur">Currently curious about:</h2>
+    <p>{{ site.currently_curious }}</p>
+  </div>
+</section>
+
+<section aria-labelledby="hi" class="section say-hi">
+  <div class="say-hi-text">
+    <h2 id="hi" class="h2 h2-big">Say hi</h2>
+    <p class="body-lg">I love a good conversation, especially one that starts with a simple question and somehow ends up somewhere completely unexpected.</p>
+    <p class="body-lg">If something here caught your attention, come say hi!</p>
+    {% include contact-links.html %}
+  </div>
+  <svg width="220" height="150" viewBox="0 0 220 150" aria-hidden="true"><g filter="url(#rough)" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 20h88v46H52l-18 16v-16H14z"/><path d="M118 60h88v46h-20v16l-18-16h-50z"/><path d="M30 38h56M30 50h36M134 78h56M134 90h28"/><path d="M104 116c-30 20-70 10-80-14" stroke-dasharray="4 6"/></g></svg>
+</section>

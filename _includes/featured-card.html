@@ -1,0 +1,8 @@
+<article class="card">
+  {% include thing-image.html thing=include.thing ratio="16/10" label=include.image_label class="sk" %}
+  <span class="chip">{{ include.label }}</span>
+  <h3>{% if include.thing.todo %}<span class="ph">{{ include.thing.title }}</span>{% else %}{{ include.thing.title }}{% endif %}</h3>
+  {% if include.thing.meta %}<p class="small"><span class="{% if include.thing.todo %}ph{% endif %}">{{ include.thing.meta }}</span></p>{% endif %}
+  <p class="text">{{ include.thing.blurb }}</p>
+  {% include thing-links.html thing=include.thing %}
+</article>

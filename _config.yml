@@ -1,0 +1,39 @@
+title: jaye.
+description: A small, human corner of the internet. Software, open source, films, farms and whatever I'm curious about this week.
+author: Jaye
+url: https://jaye.cc
+baseurl: ""
+lang: en
+
+# Blog posts live at /thoughts/<year>/<slug>/
+permalink: /thoughts/:year/:title/
+
+# Contact / social links shown on Home and About.
+# These are already public on this domain; change or remove as you like.
+links:
+  - label: Book a chat
+    url: /meet/
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/jaye-cc/
+  - label: GitHub
+    url: https://github.com/jayasanka-sack
+
+# Small, easy-to-edit line on the homepage
+currently_curious: Motion design, filmmaking, storytelling, and understanding why our brains perceive things the way they do.
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: thoughts/feed.xml
+
+# No GitHub Pages theme: the site has its own styles (assets/css/site.css)
+theme: null
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - _to_delete

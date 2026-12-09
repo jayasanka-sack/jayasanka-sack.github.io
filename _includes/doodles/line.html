@@ -1,0 +1,6 @@
+{% comment %}Legend line for the Venn diagram. style: solid | dashed | dotted{% endcomment %}
+<svg width="44" height="10" viewBox="0 0 44 10" aria-hidden="true" class="legend-line">
+  {% if include.style == "dashed" %}<path filter="url(#rough-s)" d="M2 5h40" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 10"/>
+  {% elsif include.style == "dotted" %}<path filter="url(#rough-s)" d="M2 5h40" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 11"/>
+  {% else %}<path filter="url(#rough-s)" d="M2 5h40" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>{% endif %}
+</svg>

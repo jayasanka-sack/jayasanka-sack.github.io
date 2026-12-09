@@ -1,0 +1,98 @@
+# Everything on the Things page lives here.
+#
+# Each entry:
+#   title:     what it's called
+#   todo:      true while the entry is still a placeholder (shows it highlighted)
+#   meta:      event / city / year, or just a year
+#   blurb:     one or two human sentences
+#   image:     optional, e.g. /assets/images/things/my-talk.jpg
+#   image_alt: describe the image
+#   links:     optional list of { label, url }. Leave url empty to show a [placeholder].
+#   featured:  true to show it in "Selected things" on the homepage (keep it to 3)
+#
+# Delete the placeholder entries as you add real ones.
+
+talked:
+  - title: "[Talk title]"
+    todo: true
+    meta: "[Event · city · year]"
+    blurb: A sentence or two about what you talked about, who was in the room, and what you hoped they took away.
+    links:
+      - { label: Recording, url: "" }
+      - { label: Slides, url: "" }
+    featured: true
+  - title: "[Talk title]"
+    todo: true
+    meta: "[Event · city · year]"
+    blurb: A sentence or two about what you talked about, who was in the room, and what you hoped they took away.
+    links:
+      - { label: Recording, url: "" }
+      - { label: Slides, url: "" }
+  - title: "[Talk title]"
+    todo: true
+    meta: "[Event · city · year]"
+    blurb: A sentence or two about what you talked about, who was in the room, and what you hoped they took away.
+    links:
+      - { label: Recording, url: "" }
+      - { label: Slides, url: "" }
+  - title: "[Talk title]"
+    todo: true
+    meta: "[Event · city · year]"
+    blurb: A sentence or two about what you talked about, who was in the room, and what you hoped they took away.
+    links:
+      - { label: Recording, url: "" }
+      - { label: Slides, url: "" }
+
+made:
+  - title: "[Video title]"
+    todo: true
+    kind: Video
+    blurb: What it is and why you made it.
+    links:
+      - { label: Watch, url: "" }
+    featured: true
+  - title: "[Episode or appearance]"
+    todo: true
+    kind: Podcast
+    blurb: Who you talked with and what wandered into the conversation.
+    links:
+      - { label: Listen, url: "" }
+  - title: "[Motion or film experiment]"
+    todo: true
+    kind: Experiment
+    blurb: The tiny thing you were trying to get right.
+    links:
+      - { label: Watch, url: "" }
+
+built:
+  - title: OpenMRS product quality & releases
+    meta: 2022 → now
+    blurb: Helping the OpenMRS community ship with more confidence. Tests, CI checks, and results that make sense to developers and product folks alike. A team effort, always.
+    links:
+      - { label: OpenMRS, url: "https://openmrs.org" }
+    featured: true
+  - title: Google Summer of Code with OpenMRS
+    meta: "[Year]"
+    blurb: Mentoring contributors and helping run the program for OpenMRS.
+    links:
+      - { label: Link, url: "" }
+  - title: "[Community initiative]"
+    todo: true
+    meta: "[Year]"
+    blurb: Which initiative, what you helped with, and who else was involved.
+    links:
+      - { label: Link, url: "" }
+  - title: "[Automation project]"
+    todo: true
+    meta: "[Year]"
+    blurb: Project name and one human sentence about it.
+    links:
+      - { label: Repository, url: "" }
+
+growing:
+  - title: Rubber farm
+    blurb: A completely different kind of problem-solving from writing code.
+  - title: Cinnamon
+    blurb: Growing it, and slowly learning how it all works.
+  - title: Bees
+    blurb: A recent obsession. Still learning a lot (mostly from the bees).
