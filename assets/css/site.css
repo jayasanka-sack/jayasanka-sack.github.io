@@ -328,7 +328,7 @@ a.note { font-size: 24px; text-decoration: none; padding: 10px 0; }
 .post-row { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 24px 0; }
 .post-row time { flex: 0 0 140px; font-family: var(--font-hand); font-size: 21px; }
 .post-row > div { flex: 1 1 420px; min-width: 0; }
-.post-row h2 { font-size: 22px; margin-bottom: 6px; }
+.post-row h2 { font-family: var(--font-hand); font-weight: 400; font-size: 28px; line-height: 1.2; margin-bottom: 4px; }
 .post-row p { font-size: 17px; line-height: 1.625; color: var(--ink-soft); }
 
 .stove { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding: 48px 24px; --fill: #fff; }
