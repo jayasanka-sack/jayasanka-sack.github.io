@@ -5,7 +5,7 @@ description: AI made building almost free. It didn’t make learning free, and m
 ---
 ## AI made building almost free. It didn’t make learning free, and most of us didn’t notice the difference until we started feeling a little dumber every week.
 
-![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*_cpf-mZyppbtm4z99szRHQ.png)
+![](/assets/img/thoughts/ai-can-cook-but-can-you/01.webp)
 
 A while ago, after a discussion about RAG and embeddings, a student asked me something that sounded half like a question and half like a confession: “I could just ask an AI to build the whole thing. It would probably even work. But then I’d have a shiny RAG app and no idea what’s happening inside it. How do I build it *and* actually learn the ins and outs?”
 
@@ -25,7 +25,7 @@ So the struggle is now optional. Which means the learning has to become delibera
 
 Why chickpea curry, of all things? I first gave this as a talk titled *“හදලා කඩලා ඉගෙනගමු”*, which means *“let’s learn by building and breaking”* in Sinhala. When the organizer announced the event, a tiny typo turned it into *“කඩල හදලා ඉගෙනගමු”: “let’s learn by making chickpeas.”* It became a running joke well before the session even started.
 
-![](https://miro.medium.com/v2/resize:fit:1400/1*X5YuZe-suYuyfnduOkVZOQ.png)
+![](/assets/img/thoughts/ai-can-cook-but-can-you/02.webp)
 
 So I leaned into it, and used chickpea curry as the analogy for the whole session. The typo explained the idea better than my title did.
 
@@ -161,7 +161,7 @@ Here’s the funny thing: if you’d read all that chemistry before cooking, it 
 
 The second half matters just as much. Once you know acid slows the softening, you know it for beans and lentils too, not just this one curry. Understanding the why is what lets you carry a lesson from one project to the next.
 
-![](https://miro.medium.com/v2/resize:fit:1400/1*oUc74Hwe5lq4nU91gxtOxw.png)
+![](/assets/img/thoughts/ai-can-cook-but-can-you/03.webp)
 
 ### The trap: explanations that feel like understanding
 
