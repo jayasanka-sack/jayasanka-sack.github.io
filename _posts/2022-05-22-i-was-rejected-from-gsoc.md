@@ -1,6 +1,7 @@
 ---
 title: "I was rejected from GSoC"
 description: "This is how I moved forward"
+image: /assets/img/thoughts/i-was-rejected-from-gsoc/01.webp
 ---
 
 ## This is how I moved forward

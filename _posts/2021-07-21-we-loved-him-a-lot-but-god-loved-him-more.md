@@ -1,6 +1,7 @@
 ---
 title: "We loved him a lot, but God loved him more"
 description: "The sudden death of my beloved GSoC mentor"
+image: /assets/img/thoughts/we-loved-him-a-lot-but-god-loved-him-more/01.webp
 ---
 
 ## The sudden death of my beloved GSoC mentor

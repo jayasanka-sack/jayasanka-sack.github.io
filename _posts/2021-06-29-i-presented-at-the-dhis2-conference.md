@@ -1,6 +1,7 @@
 ---
 title: "I presented at the DHIS2 Conference!"
 description: "My this year’s GSoC journey is in its third week. I spent the week developing an E2E test for the patient registration page and presenting my findings to the quality assurance…"
+image: /assets/img/thoughts/i-presented-at-the-dhis2-conference/01.webp
 ---
 
 My this year’s GSoC journey is in its third week. I spent the week developing an E2E test for the patient registration page and presenting my findings to the quality assurance team. Aside from that, it was a memorable week in my OpenMRS journey; I presented at the Digital DHIS2 Annual Conference!

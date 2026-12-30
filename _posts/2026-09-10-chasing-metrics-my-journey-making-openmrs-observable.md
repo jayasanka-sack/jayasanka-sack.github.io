@@ -1,6 +1,7 @@
 ---
 title: "Chasing Metrics: My Journey Making OpenMRS Observable"
 description: "Ever run a system in production and had absolutely no idea why it suddenly slowed to a crawl?"
+image: /assets/img/thoughts/chasing-metrics-my-journey-making-openmrs-observable/05.webp
 ---
 
 Ever run a system in production and had absolutely no idea why it suddenly slowed to a crawl? No CPU graph to check, no memory trend to squint at, just vibes and a support ticket that says “it’s slow”? That was OpenMRS for a long time. And it’s the itch that got me started on this whole project.

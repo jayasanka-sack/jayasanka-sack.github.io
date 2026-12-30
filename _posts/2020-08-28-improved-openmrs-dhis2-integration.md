@@ -1,6 +1,7 @@
 ---
 title: "Improved OpenMRS DHIS2 Integration"
 description: "Google Summer of Code 2020 Project — Final Report"
+image: /assets/img/thoughts/improved-openmrs-dhis2-integration/01.webp
 ---
 
 ## Google Summer of Code 2020 Project — Final Report
@@ -56,15 +57,15 @@ DHIS is a world-known open-source software platform for reporting, analysis, and
 
 **Community Bonding Period:**
 
-[Get Set! Ready! Code!](https://medium.com/@jayasanka_sack/get-set-ready-code-efd7cc4cbe1a)
+[Get Set! Ready! Code!](/thoughts/2020/get-set-ready-code/)
 
 **Week 1:**
 
-[Code is on Fire. Literally & Figuratively!](https://medium.com/@jayasanka_sack/code-is-on-fire-literally-figuratively-dc1d3db4078b)
+[Code is on Fire. Literally & Figuratively!](/thoughts/2020/code-is-on-fire-literally-figuratively/)
 
 **Week 2:**
 
-[Don’t just sit there. Do something. The answers will follow.](https://medium.com/@jayasanka_sack/dont-just-sit-there-do-something-the-answers-will-follow-193f7411e206)
+[Don’t just sit there. Do something. The answers will follow.](/thoughts/2020/dont-just-sit-there-do-something-the-answers-will-follow/)
 
 **Week 3:**
 

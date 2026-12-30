@@ -1,6 +1,7 @@
 ---
 title: "Integrating Android Enterprise to Entgra App Manager"
 description: "Android Enterprise is a product of Google that enables the use of android devices and apps in workplaces."
+image: /assets/img/thoughts/integrating-android-enterprise-to-entgra-app-manager/01.webp
 ---
 
 ![](/assets/img/thoughts/integrating-android-enterprise-to-entgra-app-manager/01.webp)

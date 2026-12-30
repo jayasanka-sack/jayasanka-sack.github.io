@@ -1,6 +1,7 @@
 ---
 title: "Rewriting Entgra App Manager UI"
 description: "In the modern world, many companies shift towards mobile-first workplaces. Apps place a vital role in such enterprises."
+image: /assets/img/thoughts/rewriting-entgra-app-manager-ui/01.webp
 ---
 
 <figure>

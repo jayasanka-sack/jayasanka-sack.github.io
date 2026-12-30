@@ -1,6 +1,7 @@
 ---
 title: "My First E2E Test!"
 description: "Google Summer of Code: 2nd Week"
+image: /assets/img/thoughts/my-first-e2e-test/01.webp
 ---
 
 ## Google Summer of Code: 2nd Week

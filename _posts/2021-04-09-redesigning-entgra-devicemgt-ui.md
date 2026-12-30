@@ -1,6 +1,7 @@
 ---
 title: "Redesigning Entgra DeviceMgt UI"
 description: "The Entgra IoT server has fascinating MDM functionality. The previous MDM (known as DeviceMgt) UI was kind of old and the company decided to rewrite the UI using ReactJS to make…"
+image: /assets/img/thoughts/redesigning-entgra-devicemgt-ui/01.webp
 ---
 
 The Entgra IoT server has fascinating MDM functionality. The previous MDM (known as DeviceMgt) UI was kind of old and the company decided to rewrite the UI using ReactJS to make it well optimized and highly configurable. I was so fortunate to be a part of that team.

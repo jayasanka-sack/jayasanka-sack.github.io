@@ -1,6 +1,7 @@
 ---
 title: "Many hands make light work"
 description: "How I groomed a new team to handle 3.x E2E tests at OpenMRS"
+image: /assets/img/thoughts/many-hands-make-light-work/01.webp
 ---
 
 ## How I groomed a new team to handle 3.x E2E tests at OpenMRS

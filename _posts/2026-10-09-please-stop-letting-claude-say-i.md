@@ -1,6 +1,7 @@
 ---
 title: "Please stop letting Claude say “I”"
 description: "I work on OpenMRS, an open-source medical records system used by health facilities around the world."
+image: /assets/img/thoughts/please-stop-letting-claude-say-i/01.webp
 ---
 
 ![](/assets/img/thoughts/please-stop-letting-claude-say-i/01.webp)

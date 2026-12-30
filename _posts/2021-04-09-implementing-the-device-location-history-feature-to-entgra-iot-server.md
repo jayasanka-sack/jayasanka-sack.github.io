@@ -1,6 +1,7 @@
 ---
 title: "Implementing the device location history feature to Entgra IoT Server"
 description: "Entgra IoT server is a product that brings the flexibility of open source to the Internet of Things, mobile projects, and mobile devices."
+image: /assets/img/thoughts/implementing-the-device-location-history-feature-to-entgra-iot-server/01.webp
 ---
 
 <figure>

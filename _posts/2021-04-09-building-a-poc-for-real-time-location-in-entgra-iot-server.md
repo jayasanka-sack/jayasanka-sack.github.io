@@ -1,6 +1,7 @@
 ---
 title: "Building a POC for real-time location in Entgra IoT Server"
 description: "Live location is also a vital feature that enables IT admins to track the real-time location of devices belonging to the organization."
+image: /assets/img/thoughts/building-a-poc-for-real-time-location-in-entgra-iot-server/01.webp
 ---
 
 ![](/assets/img/thoughts/building-a-poc-for-real-time-location-in-entgra-iot-server/01.webp)

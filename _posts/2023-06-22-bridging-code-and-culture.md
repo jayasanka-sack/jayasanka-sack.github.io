@@ -1,6 +1,7 @@
 ---
 title: "Bridging Code and Culture"
 description: "My Journey Through the OpenMRS Hackathon in Ethiopia"
+image: /assets/img/thoughts/bridging-code-and-culture/01.webp
 ---
 
 ## My Journey Through the OpenMRS Hackathon in Ethiopia

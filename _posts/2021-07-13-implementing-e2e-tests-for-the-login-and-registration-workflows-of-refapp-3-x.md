@@ -1,6 +1,7 @@
 ---
 title: "Implementing E2E tests for the Login and Registration workflows of RefApp 3.x"
 description: "After going through a lot of trials and errors, I was able to complete writing E2E tests for the login, patient search and patient registration workflows."
+image: /assets/img/thoughts/implementing-e2e-tests-for-the-login-and-registration-workflows-of-refapp-3-x/03.webp
 ---
 
 After going through a lot of trials and errors, I was able to complete writing E2E tests for the login, patient search and patient registration workflows. The goal of the task was to give users confidence that the Login, Search & Registration workflows of the RefApp 3.x are working as expected. This is a quick update on what I discovered while working on this task.

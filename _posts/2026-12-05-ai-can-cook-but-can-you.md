@@ -1,6 +1,7 @@
 ---
 title: AI Can Cook. But Can You?
 description: AI made building almost free. It didn’t make learning free, and most of us didn’t notice the difference until we started feeling a little dumber every week.
+image: /assets/img/thoughts/ai-can-cook-but-can-you/01.webp
 
 ---
 ## AI made building almost free. It didn’t make learning free, and most of us didn’t notice the difference until we started feeling a little dumber every week.
