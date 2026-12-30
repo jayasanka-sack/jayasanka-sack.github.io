@@ -7,16 +7,16 @@ description: "My Google Summer of Code Journey — Week 7"
 
 This is the seventh week of my GSoC project. Since my Kawesi passed away, Brandon became my primary mentor. We had a call last Thursday to plan the next steps of the project. Here are the defined key milestones:
 
-**EOW July 26
-**Solution for data mutation management
+**EOW July 26**  
+Solution for data mutation management  
 Registration Workflow
 
-**EOW August 2
-**Clinical Visit Workflow
+**EOW August 2**  
+Clinical Visit Workflow  
 Documentation
 
-**EOW August 9
-**Triaging & Vitals Workflow
+**EOW August 9**  
+Triaging & Vitals Workflow  
 User Settings Workflow
 
 The main focus of this week was to make the tests repeatable despite data mutations. The tests should ideally be run against a dockerized server and dockerized database, with the data stored in the container itself. Such that any changes are lost each time a new container is spun up. The QA team follows the same process for the 2.x tests.

@@ -46,4 +46,6 @@ Here’s the talk thread of the sprint:
 
 Considering our performance, our team was invited for a call with Grace Potma, the product manager at OpenMRS and Jonathan Dick, asst. professor at Indiana University School of Medicine, who leads the Microfrontend Squad of OpenMRS. We got to know each other and had a discussion on future developments. The cover image of this blog is a screenshot taken on that call.
 
+---
+
 Next week I’ll post about how I was featured in an OpenMRS Global Good Progress Report.

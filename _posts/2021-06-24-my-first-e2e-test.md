@@ -4,7 +4,7 @@ description: "Google Summer of Code: 2nd Week"
 image: /assets/img/thoughts/my-first-e2e-test/01.webp
 ---
 
-## Google Summer of Code: 2nd Week
+Google Summer of Code: 2nd Week
 
 ![](/assets/img/thoughts/my-first-e2e-test/01.webp)
 
@@ -73,8 +73,8 @@ Moreover, I joined both the OpenMRS QA team and the Microfrontend squad and pres
 
 Follow/connect with me anytime.
 
-Github: [https://github.com/jayasanka-sack](https://github.com/jayasanka-sack)
-Linkedin: [https://www.linkedin.com/in/jayasanka-sack](https://www.linkedin.com/in/jayasanka-sack/)
-Facebook: [https://www.facebook.com/jayasanka.sack](https://www.facebook.com/jayasanka.sack)
+Github: <https://github.com/jayasanka-sack>  
+Linkedin: [https://www.linkedin.com/in/jayasanka-sack](https://www.linkedin.com/in/jayasanka-sack/)  
+Facebook: <https://www.facebook.com/jayasanka.sack>
 
 *The drawing is inspired by RedBull. :D*

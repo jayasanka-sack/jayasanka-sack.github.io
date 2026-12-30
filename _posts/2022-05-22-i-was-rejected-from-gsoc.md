@@ -4,7 +4,7 @@ description: "This is how I moved forward"
 image: /assets/img/thoughts/i-was-rejected-from-gsoc/01.webp
 ---
 
-## This is how I moved forward
+This is how I moved forward
 
 ![](/assets/img/thoughts/i-was-rejected-from-gsoc/01.webp)
 
@@ -40,7 +40,7 @@ I was able to present confidently at a number of conferences. Soon, I became a r
 
 [Recommending Jayasanka Weerasinghe for /dev/3](https://talk.openmrs.org/t/recommending-jayasanka-weerasinghe-for-dev-3/31841)
 
-[OpenMRS on Twitter: "Kudos to community contributors & presenters @jayasanka_sack and @Piumal1999 for their hard work to update the module, and such an energetic presentation!Big thanks to @jembi_hs for their original work on this important module. / Twitter"](https://twitter.com/openmrs/status/1407678723973816320)
+[A tweet posted by OpenMRS after presenting at the DHIS2 Anual Conference 2021](https://twitter.com/OpenMRS/status/1407678723973816320)
 
 Here’s a summary of the project:
 

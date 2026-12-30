@@ -10,7 +10,7 @@ image: /assets/img/thoughts/we-loved-him-a-lot-but-god-loved-him-more/01.webp
 
 It was 5:40 pm on my time last Friday. I received a message from Juliet; one of my colleagues at OpenMRS.
 
-*“My bro, pray for Joseph Kawesi, the building has collapsed to him.
+*“My bro, pray for Joseph Kawesi, the building has collapsed to him.  
 I can’t tell his state for am just rushing there to join Kayiwa. God be with you.”*
 
 I was frightened. I was curious as to what had transpired, but she had not responded.
@@ -18,6 +18,8 @@ I was frightened. I was curious as to what had transpired, but she had not respo
 After ten minutes, I got a new message,
 
 *“he has died”*
+
+---
 
 I met Joseph a year ago while working as a GSoC student at OpenMRS. At the time, I was focusing on improving OpenMRS DHIS2 Integration with the OpenMRS DHIS2 reporting. Kawesi joined the Covid Squad and introduced the DHIS2 connector module, which Jembi had initially developed. We were impressed by his explanation of the module’s features, so we proceeded to that module. That’s where I first met him. Then we collaborated to improve the module.
 

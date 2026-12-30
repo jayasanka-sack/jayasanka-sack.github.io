@@ -1,6 +1,6 @@
 ---
 title: "Code is on Fire. Literally & Figuratively!"
-description: "This is the 1st week of my GSoC project. Again this was a busy week with my university internship and my GSoC project."
+description: "This is the 1st week of my GSoC project. Again, this was a busy week with my university internship and my GSoC project.…"
 image: /assets/img/thoughts/code-is-on-fire-literally-figuratively/01.webp
 ---
 
@@ -41,8 +41,6 @@ On Sunday I had a call with my mentor. He reviewed my progress and gave me a lot
 
 Follow/Connect with me anytime.
 
-Github: [https://github.com/jayasanka-sack](https://github.com/jayasanka-sack)
-
-Linkedin: [https://www.linkedin.com/in/jayasanka-sack](https://www.linkedin.com/in/jayasanka-sack/)
-
-Facebook: [https://www.facebook.com/jayasanka.sack](https://www.facebook.com/jayasanka.sack)
+Github: <https://github.com/jayasanka-sack>  
+Linkedin: [https://www.linkedin.com/in/jayasanka-sack](https://www.linkedin.com/in/jayasanka-sack/)  
+Facebook: <https://www.facebook.com/jayasanka.sack>

@@ -1,6 +1,6 @@
 ---
 title: "Implementing E2E tests for the Login and Registration workflows of RefApp 3.x"
-description: "After going through a lot of trials and errors, I was able to complete writing E2E tests for the login, patient search and patient registration workflows."
+description: "After going through a lot of trials and errors, I was able to complete writing E2E tests for the login, patient search and patient…"
 image: /assets/img/thoughts/implementing-e2e-tests-for-the-login-and-registration-workflows-of-refapp-3-x/03.webp
 ---
 
@@ -77,24 +77,19 @@ Example:
 
 ![](/assets/img/thoughts/implementing-e2e-tests-for-the-login-and-registration-workflows-of-refapp-3-x/03.webp)
 
-[https://github.com/openmrs/openmrs-contrib-qaframework/runs/3048723547?check_suite_focus=true](https://github.com/openmrs/openmrs-contrib-qaframework/runs/3048723547?check_suite_focus=true)
+<https://github.com/openmrs/openmrs-contrib-qaframework/runs/3048723547?check_suite_focus=true>
 
 ### **What I discovered?**
 
 When I’m implementing the tests for the above workflows, I discovered the following issues:
 
-1. **Issues in the registration page**
-When clicking on the “Create Patient” button,
-*If the user hasn’t selected a gender:*
-The page neither shows any validation errors nor create a patient. It remains silent.
-*If the details are correct:*
-A popup message is displayed, and the patient is being created on the backend. But the page doesn’t redirect anywhere else. When the user tries to navigate to another page, it displays a confirmation message as follows:
+1. **Issues in the registration page**   When clicking on the “Create Patient” button,   *If the user hasn’t selected a gender:*   The page neither shows any validation errors nor create a patient. It remains silent.   *If the details are correct:*   A popup message is displayed, and the patient is being created on the backend. But the page doesn’t redirect anywhere else. When the user tries to navigate to another page, it displays a confirmation message as follows:
 
 ![](/assets/img/thoughts/implementing-e2e-tests-for-the-login-and-registration-workflows-of-refapp-3-x/04.webp)
 
 The country has auto-filled with “Uganda” and needs to clear it every time if the patient’s country is different. However, it’s not a problem if the default country is configurable.
 
-2. **Different versions**
+2. **Different versions**  
 The UI is not identical when running it using `npx openmrs develop` (within the `openmrs-esm-template-app` repo) and directly visiting the [demo server.](https://openmrs-spa.org/openmrs/spa)
 
 <figure>
@@ -107,21 +102,17 @@ The UI is not identical when running it using `npx openmrs develop` (within the 
   <figcaption>The homepage of the local instance</figcaption>
 </figure>
 
-3. Long page loading time
-Sometimes it takes a long time to load pages. Also, it pretended to be loaded in some cases while loading components slowly. Therefore, I had to increase the maximum waiting time to 40 seconds in cypress to avoid getting the tests failed.
-Tested on:
-*Browsers: Chrome and Safari
-Devices: Macbook Pro M1 16GB, Macbook Pro 2015 8GB
+3. Long page loading time  
+Sometimes it takes a long time to load pages. Also, it pretended to be loaded in some cases while loading components slowly. Therefore, I had to increase the maximum waiting time to 40 seconds in cypress to avoid getting the tests failed.  
+Tested on:  
+*Browsers: Chrome and Safari  
+Devices: Macbook Pro M1 16GB, Macbook Pro 2015 8GB  
 Connection: ~10Mbps*
 
 **Other issues/doubts**
 
 The following are some other issues or doubts I’m having,
 
-1. **Creating an unidentified patient**
-On ticket [RATEST-150](https://issues.openmrs.org/browse/RATEST-150) , it instructs to create an Unidentified patient with only a gender. But the UI doesn’t allow to do it. I have raised this question on the ticket.
-2. **Searching a patient**
-It’s impossible to achieve the given instruction on searching a patient. Especially for searching for a non-existing user “Andria Faiza”. The next scenario creates a patient with the same name. Therefore, the test will fail when running it for the second time, because “Andria Faiza” now exists on the database.
-Since the server is deployed on the cloud and the state of the data in the server is unpredictable, searching for an existing user also might fail because anyone can edit the data on the test server.
-3. **When to use scenarios and scenario outlines**
-I have seen that we have used scenario outlines in most of the places. I’m not clear when to use scenarios and scenario outlines. It would be appreciated if someone could share an online resource to read some more.
+1. **Creating an unidentified patient**   On ticket [RATEST-150](https://issues.openmrs.org/browse/RATEST-150) , it instructs to create an Unidentified patient with only a gender. But the UI doesn’t allow to do it. I have raised this question on the ticket.
+2. **Searching a patient**   It’s impossible to achieve the given instruction on searching a patient. Especially for searching for a non-existing user “Andria Faiza”. The next scenario creates a patient with the same name. Therefore, the test will fail when running it for the second time, because “Andria Faiza” now exists on the database.   Since the server is deployed on the cloud and the state of the data in the server is unpredictable, searching for an existing user also might fail because anyone can edit the data on the test server.
+3. **When to use scenarios and scenario outlines**   I have seen that we have used scenario outlines in most of the places. I’m not clear when to use scenarios and scenario outlines. It would be appreciated if someone could share an online resource to read some more.

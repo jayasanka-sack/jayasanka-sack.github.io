@@ -23,8 +23,8 @@ None of them worked and instead produced dozens of new errors. I am still invest
 
 Meanwhile, I reported some bugs on the 3.x frontend.
 
-- [https://issues.openmrs.org/browse/MF-671](https://issues.openmrs.org/browse/MF-671)
-- [https://issues.openmrs.org/projects/MF/issues/MF-673](https://issues.openmrs.org/projects/MF/issues/MF-673)
+- <https://issues.openmrs.org/browse/MF-671>
+- <https://issues.openmrs.org/projects/MF/issues/MF-673>
 - [https://issues.openmrs.org/projects/MF/issues/MF-672](https://issues.openmrs.org/projects/MF/issues/MF-672?filter=allopenissues)
 
 In addition, I began working on the user settings workflow. It basically involves changing the locale and the location.

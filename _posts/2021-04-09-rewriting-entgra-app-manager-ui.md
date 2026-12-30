@@ -1,6 +1,6 @@
 ---
 title: "Rewriting Entgra App Manager UI"
-description: "In the modern world, many companies shift towards mobile-first workplaces. Apps place a vital role in such enterprises."
+description: "In the modern world, many companies shift towards mobile-first workplaces. Apps place a vital role in such enterprises. Mobile Application…"
 image: /assets/img/thoughts/rewriting-entgra-app-manager-ui/01.webp
 ---
 
@@ -56,7 +56,5 @@ The newly built application comes with the following features,
 
 ### References
 
-1. Google LLC (2012) *Mobile application management: Google Patents 
-*Available at: [https://patents.google.com/patent/US9792585B2/en](https://patents.google.com/patent/US9792585B2/en) (Accessed: 19 August 2020).
-2. Entgra (2020) *Entgra Product Documentation: Entgra.io 
-*Available at: [https://entgra-documentation.gitlab.io/home/](https://entgra-documentation.gitlab.io/home/) (Accessed: 20 August 2020).
+1. Google LLC (2012) *Mobile application management: Google Patents*   Available at: <https://patents.google.com/patent/US9792585B2/en> (Accessed: 19 August 2020).
+2. Entgra (2020) *Entgra Product Documentation: Entgra.io*   Available at: <https://entgra-documentation.gitlab.io/home/> (Accessed: 20 August 2020).

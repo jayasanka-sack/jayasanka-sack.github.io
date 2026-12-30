@@ -12,7 +12,7 @@ image: /assets/img/thoughts/improved-openmrs-dhis2-integration/01.webp
 - **Primary mentor:** [Akshika Wijesundara](https://www.linkedin.com/in/akshika/)
 - **Backup mentor:** [Sai Sandeep Mutyala](https://www.linkedin.com/in/sai-sandeep-mutyala/)
 - **Student:** [Jayasanka Weerasinghe](https://www.linkedin.com/in/jayasanka-sack/)
-- **Project Link: **[GSoC 2020 : Improved OpenMRS DHIS2 Integration](https://wiki.openmrs.org/display/projects/GSoC+2020+%3A+Improved+OpenMRS+DHIS2+Integration)
+- **Project Link:** [GSoC 2020 : Improved OpenMRS DHIS2 Integration](https://wiki.openmrs.org/display/projects/GSoC+2020+%3A+Improved+OpenMRS+DHIS2+Integration)
 
 ## Overview
 
@@ -31,11 +31,11 @@ DHIS is a world-known open-source software platform for reporting, analysis, and
 
 **Pull Requests:**
 
-[openmrs/openmrs-module-dhisreport](https://github.com/openmrs/openmrs-module-dhisreport/pulls)
+[openmrs/openmrs-module-dhisreport](https://github.com/openmrs/openmrs-module-dhisreport/pulls?q=is%3Apr+author%3Ajayasanka-sack+is%3Aclosed)
 
 **Issues:**
 
-[OpenMRS-ADX-DHIS Reporting Module :OpenMRS Issues](https://issues.openmrs.org/browse/DRM-64)
+[OpenMRS-ADX-DHIS Reporting Module :OpenMRS Issues](https://issues.openmrs.org/browse/DRM-64?jql=project%20%3D%20DRM%20AND%20assignee%20in%20%28jayasanka%29%20ORDER%20BY%20priority%20DESC%2C%20updated%20DESC)
 
 **Talk Threads:**
 
@@ -51,7 +51,7 @@ DHIS is a world-known open-source software platform for reporting, analysis, and
 
 **Other talk threads:**
 
-[Search results for '@jayasanka' - OpenMRS Talk](https://talk.openmrs.org/search)
+[Search results for '@jayasanka' - OpenMRS Talk](https://talk.openmrs.org/search?q=%40jayasanka)
 
 ## Weekly Blog Posts
 
@@ -69,39 +69,39 @@ DHIS is a world-known open-source software platform for reporting, analysis, and
 
 **Week 3:**
 
-[To understand something, visualize it!](https://medium.com/@jayasanka_sack/to-understand-something-visualize-it-39f641baf678)
+[To understand something, visualize it!](/thoughts/2020/to-understand-something-visualize-it/)
 
 **Week 4:**
 
-[Taming the beast](https://medium.com/@jayasanka_sack/taming-the-beast-4c7722997a67)
+[Taming the beast](/thoughts/2020/taming-the-beast/)
 
 **Week 5:**
 
-[To commit or not to commit](https://medium.com/@jayasanka_sack/to-commit-or-not-to-commit-e40c5f77869c)
+[To commit or not to commit](/thoughts/2020/to-commit-or-not-to-commit/)
 
 **Week 6:**
 
-[The Breakup](https://medium.com/@jayasanka_sack/the-breakup-f0db46659b71)
+[The Breakup](/thoughts/2020/the-breakup/)
 
 **Week 7:**
 
-[The Blueprint](https://medium.com/@jayasanka_sack/the-blueprint-184e23be9363)
+[The Blueprint](/thoughts/2020/the-blueprint/)
 
 **Week 8:**
 
-[This is the better one. It’s identical.](https://medium.com/@jayasanka_sack/this-is-the-better-one-its-identical-43fceb99db0)
+[This is the better one. It’s identical.](/thoughts/2020/this-is-the-better-one-its-identical/)
 
 **Week 9:**
 
-[Sam’s Patrol is not Sam’s Patrol!](https://medium.com/@jayasanka_sack/sams-patrol-is-not-sam-s-patrol-a0502026ba31)
+[Sam’s Patrol is not Sam’s Patrol!](/thoughts/2020/sams-petrol-is-not-sams-petrol/)
 
 **Week 10:**
 
-[How did my keyboard save lives during the COVID-19 Pandemic?](https://medium.com/@jayasanka_sack/how-did-my-keyboard-save-lives-during-the-covid-19-pandemic-9eca015f8172)
+[How did my keyboard save lives during the COVID-19 Pandemic?](/thoughts/2020/how-did-my-keyboard-save-lives-during-the-covid-19-pandemic/)
 
 **Week 11:**
 
-[Comparison between OpenMRS DHIS2 integrations](https://medium.com/@jayasanka_sack/comparison-between-openmrs-dhis2-integrations-9742272bb8b6)
+[Comparison between OpenMRS DHIS2 integrations](/thoughts/2020/comparison-between-openmrs-dhis2-integrations/)
 
 ## Resources
 
@@ -111,22 +111,15 @@ DHIS is a world-known open-source software platform for reporting, analysis, and
 - [COVID-Squad notes](https://notes.openmrs.org/covidsquad2020)
 - [Demo of the work done so far](https://drive.google.com/file/d/15MwS5km_z_MDjmeQuMyRyTj4D2AVDooN/view)
 - [ADX specification](https://ihe.net/uploadedFiles/Documents/QRPH/IHE_QRPH_Suppl_ADX.pdf)
-- [ADX-HIV content profile](https://ihe.net/uploadedFiles/Documents/QRPH/IHE_QRPH_Suppl_ADX-HIV.pdfhttps://medium.com/@jayasanka_sack/comparison-between-openmrs-dhis2-integrations-9742272bb8b6)
+- [ADX-HIV content profile](https://ihe.net/uploadedFiles/Documents/QRPH/IHE_QRPH_Suppl_ADX-HIV.pdf/thoughts/2020/comparison-between-openmrs-dhis2-integrations/)
 - [Dive into DHIS2 Integration work: What’s done, and gaps to know](https://docs.google.com/presentation/d/1QkyaN9L14fu_iSjURZ5F4hlDj7viz6ufQtaKfLwN9kw/edit?usp=sharing)
-- [Comparison between the DHIS2 Connector Module, DHIS2 Reporting Module branches, and UgandaEMR approach](https://medium.com/@jayasanka_sack/comparison-between-openmrs-dhis2-integrations-9742272bb8b6)
+- [Comparison between the DHIS2 Connector Module, DHIS2 Reporting Module branches, and UgandaEMR approach](/thoughts/2020/comparison-between-openmrs-dhis2-integrations/)
 - [Summary: Comparison between OpenMRS DHIS2 integrations](https://docs.google.com/presentation/d/16-20-UgZLnU2KuMps2HXMzu9ZEmdIRVWmY1qXz-pOG4/edit?usp=sharing)
 - [Summary: Reconcile DHIS2 Reporting module branches](https://docs.google.com/presentation/d/1IdN2mo1acBKrBDV3cIGCNpy0__lQldQbgn9ZCO1lrJ4/edit?usp=sharing)
 
 ## Future Work
 
-1. **Reconcile DHIS2 Reporting module branches**
-To make the module available in production, the `adx` and `adx-disaggregations` branches should be merged to master to ensure the module has the following,
-- Use CODE values instead of UIDs
-- Use DHIS2 friendly terms at the dataset level
-- Define a standard set of concepts/terms to use
-- Import datasets using a connected DHIS2 instance
-- Support multiple Period Types
-- Map OMRS locations with DHIS2 Organisation Unit codes
+1. **Reconcile DHIS2 Reporting module branches**   To make the module available in production, the `adx` and `adx-disaggregations` branches should be merged to master to ensure the module has the following,   - Use CODE values instead of UIDs   - Use DHIS2 friendly terms at the dataset level   - Define a standard set of concepts/terms to use   - Import datasets using a connected DHIS2 instance   - Support multiple Period Types   - Map OMRS locations with DHIS2 Organisation Unit codes
 2. **Develop the UI using Micro Frontends**
 3. **Add custom SQL Queries support**
 4. **Add Export functionality (export SQL-mapped dataset from the module)**

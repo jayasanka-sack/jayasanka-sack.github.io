@@ -1,7 +1,7 @@
 ---
 title: "Chasing Metrics: My Journey Making OpenMRS Observable"
-description: "Ever run a system in production and had absolutely no idea why it suddenly slowed to a crawl?"
-image: /assets/img/thoughts/chasing-metrics-my-journey-making-openmrs-observable/05.webp
+description: "Ever run a system in production and had absolutely no idea why it suddenly slowed to a crawl? No CPU graph to check, no memory trend to…"
+image: /assets/img/thoughts/chasing-metrics-my-journey-making-openmrs-observable/01.webp
 ---
 
 Ever run a system in production and had absolutely no idea why it suddenly slowed to a crawl? No CPU graph to check, no memory trend to squint at, just vibes and a support ticket that says “it’s slow”? That was OpenMRS for a long time. And it’s the itch that got me started on this whole project.
@@ -20,12 +20,12 @@ No config files to write, no external services to provision, just metrics and da
 
 ![](/assets/img/thoughts/chasing-metrics-my-journey-making-openmrs-observable/03.webp)
 
-You can try it out here: [https://github.com/openmrs/openmrs-distro-referenceapplication/pull/1054](https://github.com/openmrs/openmrs-distro-referenceapplication/pull/1054)
+You can try it out here: <https://github.com/openmrs/openmrs-distro-referenceapplication/pull/1054>
 
 I also wrote up two wiki pages so nobody would be left guessing:
 
-- A non-technical guide for anyone who just wants to read the dashboards: [https://openmrs.atlassian.net/wiki/spaces/docs/pages/1217134605/Monitoring+Stack+Non-technical+User+Guide](https://openmrs.atlassian.net/wiki/spaces/docs/pages/1217134605/Monitoring+Stack+Non-technical+User+Guide)
-- A technical architecture reference for anyone who wants to know how the sausage is made: [https://openmrs.atlassian.net/wiki/spaces/docs/pages/1216053310/Monitoring+Stack+Technical+architecture+reference](https://openmrs.atlassian.net/wiki/spaces/docs/pages/1216053310/Monitoring+Stack+Technical+architecture+reference)
+- A non-technical guide for anyone who just wants to read the dashboards: <https://openmrs.atlassian.net/wiki/spaces/docs/pages/1217134605/Monitoring+Stack+Non-technical+User+Guide>
+- A technical architecture reference for anyone who wants to know how the sausage is made: <https://openmrs.atlassian.net/wiki/spaces/docs/pages/1216053310/Monitoring+Stack+Technical+architecture+reference>
 
 ![](/assets/img/thoughts/chasing-metrics-my-journey-making-openmrs-observable/04.webp)
 
@@ -49,7 +49,7 @@ That language is **OpenTelemetry**, or OTel for short. If you haven’t run into
 
 Here’s the fun part: getting **OpenMRS core** itself to emit metrics this way turned out to be refreshingly simple from the user’s side. Set the environment variable `OMRS_OTEL_ENABLED=true`, and OpenMRS core starts exporting JVM metrics to whatever OTLP endpoint you point it at. That's it. No custom integration, no bespoke exporter to write. Anyone running Prometheus, a commercial APM tool, or their own custom pipeline can just grab the data.
 
-Core PR: [https://github.com/openmrs/openmrs-core/pull/6522](https://github.com/openmrs/openmrs-core/pull/6522)
+Core PR: <https://github.com/openmrs/openmrs-core/pull/6522>
 
 ![](/assets/img/thoughts/chasing-metrics-my-journey-making-openmrs-observable/07.webp)
 
@@ -57,7 +57,7 @@ I didn’t want to leave the people using our bundled setup behind either, so I 
 
 > *OpenMRS exports standard OTel. Grab it however you like, or just use our bundled setup.*
 
-Distro PR: [https://github.com/openmrs/openmrs-distro-referenceapplication/pull/1069](https://github.com/openmrs/openmrs-distro-referenceapplication/pull/1069)
+Distro PR: <https://github.com/openmrs/openmrs-distro-referenceapplication/pull/1069>
 
 Progress, right? Except I’d solved half the problem. Phase 2 covered JVM and application metrics beautifully, but what about the infrastructure-level usage metrics from Phase 1, the container CPU and RAM numbers coming out of cAdvisor? Those still weren’t available over OTel. So if you wanted to bring your own monitoring backend, you’d only ever get part of the picture. Close, but not quite there.
 

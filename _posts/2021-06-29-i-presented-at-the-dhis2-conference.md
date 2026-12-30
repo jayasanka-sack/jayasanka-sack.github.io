@@ -1,6 +1,6 @@
 ---
 title: "I presented at the DHIS2 Conference!"
-description: "My this year’s GSoC journey is in its third week. I spent the week developing an E2E test for the patient registration page and presenting my findings to the quality assurance…"
+description: "My this year’s GSoC journey is in its third week. I spent the week developing an E2E test for the patient registration page and presenting…"
 image: /assets/img/thoughts/i-presented-at-the-dhis2-conference/01.webp
 ---
 
@@ -24,11 +24,11 @@ After a few weeks, we received an email informing us that our abstract had been 
 
 Due to the COVID-19 pandemic, the conference was entirely digital this year. However, it enabled many more participants from all over the world to join. There were over 1500 attendees representing 125 countries. Piumal and I were fortunate to be two of the conference’s 182 speakers. Here’s a video of the presentation we gave. Unfortunately, zoom has only recorded the screen. It didn’t capture our faces. xD
 
-[https://youtu.be/W6htSbyVeY8?t=987](https://youtu.be/W6htSbyVeY8?t=987)
+<https://youtu.be/W6htSbyVeY8?t=987>
 
 Here are some of the responses:
 
-[OpenMRS on Twitter: "Kudos to community contributors & presenters @jayasanka_sack and @Piumal1999 for their hard work to update the module, and such an energetic presentation!Big thanks to @jembi_hs for their original work on this important module. / Twitter"](https://twitter.com/openmrs/status/1407678723973816320)
+[https://twitter.com/OpenMRS/status/1407678723973816320](https://twitter.com/OpenMRS/status/1407678723973816320)
 
 <figure>
   <img src="/assets/img/thoughts/i-presented-at-the-dhis2-conference/01.webp" alt="Some of the responses received right after the presentation">

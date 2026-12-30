@@ -1,6 +1,6 @@
 ---
 title: "Redesigning Entgra DeviceMgt UI"
-description: "The Entgra IoT server has fascinating MDM functionality. The previous MDM (known as DeviceMgt) UI was kind of old and the company decided to rewrite the UI using ReactJS to make…"
+description: "The Entgra IoT server has fascinating MDM functionality. The previous MDM (known as DeviceMgt) UI was kind of old and the company decided…"
 image: /assets/img/thoughts/redesigning-entgra-devicemgt-ui/01.webp
 ---
 
@@ -34,5 +34,5 @@ The same view after developing using react. (Some parts were changed after revie
   <figcaption>A screenshot of the single device view of Entgra DeviceMgt UI</figcaption>
 </figure>
 
-The new UI changed as a proprietary plugin in the middle of the project. Only some parts of the work are available publicly.
-[https://gitlab.com/entgra/carbon-device-mgt/-/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=jayasanka-sack&search=devicemgt](https://gitlab.com/entgra/carbon-device-mgt/-/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=jayasanka-sack&search=devicemgt)
+The new UI changed as a proprietary plugin in the middle of the project. Only some parts of the work are available publicly.  
+<https://gitlab.com/entgra/carbon-device-mgt/-/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&author_username=jayasanka-sack&search=devicemgt>

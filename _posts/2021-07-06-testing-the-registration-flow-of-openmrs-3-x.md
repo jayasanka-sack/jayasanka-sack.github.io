@@ -1,6 +1,6 @@
 ---
 title: "Testing the registration flow of OpenMRS 3.x"
-description: "This is my 4th week of Google summer of code. The main focus of this week was to complete and end to end test for the patient registration flow."
+description: "This is my 4th week of Google summer of code. The main focus of this week was to complete and end to end test for the patient registration…"
 ---
 
 This is my 4th week of Google summer of code. The main focus of this week was to complete and end to end test for the patient registration flow. There are two scenarios for the patient registration flow. One is searching for a patient, while the other is registering one.
@@ -83,6 +83,6 @@ As always, thanks, Google and OpenMRS for this wonderful opportunity!
 
 Follow/connect with me anytime.
 
-Github: [https://github.com/jayasanka-sack](https://github.com/jayasanka-sack)
-Linkedin: [https://www.linkedin.com/in/jayasanka-sack](https://www.linkedin.com/in/jayasanka-sack/)
-Facebook: [https://www.facebook.com/jayasanka.sack](https://www.facebook.com/jayasanka.sack)
+Github: <https://github.com/jayasanka-sack>  
+Linkedin: [https://www.linkedin.com/in/jayasanka-sack](https://www.linkedin.com/in/jayasanka-sack/)  
+Facebook: <https://www.facebook.com/jayasanka.sack>

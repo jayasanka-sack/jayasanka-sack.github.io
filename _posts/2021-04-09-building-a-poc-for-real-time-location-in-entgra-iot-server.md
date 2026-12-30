@@ -1,6 +1,6 @@
 ---
 title: "Building a POC for real-time location in Entgra IoT Server"
-description: "Live location is also a vital feature that enables IT admins to track the real-time location of devices belonging to the organization."
+description: "Live location is also a vital feature that enables IT admins to track the real-time location of devices belonging to the organization. The…"
 image: /assets/img/thoughts/building-a-poc-for-real-time-location-in-entgra-iot-server/01.webp
 ---
 
@@ -30,5 +30,5 @@ The UI is developed using ReactJS. I used the [leaflet](https://leafletjs.com/) 
   <figcaption>A screenshot of the POC for real-time location in Entgra IoT Server</figcaption>
 </figure>
 
-Link to the work I have done:
-[https://gitlab.com/entgra/carbon-device-mgt/-/merge_requests/390](https://gitlab.com/entgra/carbon-device-mgt/-/merge_requests/390)
+Link to the work I have done:  
+<https://gitlab.com/entgra/carbon-device-mgt/-/merge_requests/390>

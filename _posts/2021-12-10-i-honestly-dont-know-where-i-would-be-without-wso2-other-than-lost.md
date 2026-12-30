@@ -1,6 +1,6 @@
 ---
 title: "I honestly don’t know where I would be without WSO2, other than lost"
-description: "In 2017, I was one of the four luckiest students selected for the WSO2 10-Year Customer Anniversary Undergraduate Scholarship Program."
+description: "In 2017, I was one of the four luckiest students selected for the WSO2 10-Year Customer Anniversary Undergraduate Scholarship Program. It…"
 image: /assets/img/thoughts/i-honestly-dont-know-where-i-would-be-without-wso2-other-than-lost/01.webp
 ---
 
@@ -37,7 +37,7 @@ After four years, right at my graduation, I wanted to express my heartfelt appre
 
 > I honestly don’t know where I would be without WSO2, other than lost. Thank you for making me the person I am.
 
-> Sincerely,
+> Sincerely,  
 > Jayasanka
 
 ### Some memories along the way,

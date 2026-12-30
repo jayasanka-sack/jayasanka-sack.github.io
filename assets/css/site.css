@@ -406,6 +406,10 @@ a.note { font-size: 24px; text-decoration: none; padding: 10px 0; }
 .prose img { border-radius: 12px; }
 .prose figure { margin: 0; }
 .prose figcaption { margin-top: .6em; font-size: 15px; line-height: 1.5; color: var(--ink-soft); opacity: .75; }
+.prose .table-scroll { overflow-x: auto; }
+.prose table { border-collapse: collapse; font-size: 15px; line-height: 1.45; min-width: 100%; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 8px 14px 8px 0; border-bottom: 1px solid var(--slot); }
+.prose th { color: var(--ink); font-weight: 700; white-space: nowrap; }
 .prose .video { position: relative; aspect-ratio: 16 / 9; }
 .prose .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 12px; }
 .prose hr {
