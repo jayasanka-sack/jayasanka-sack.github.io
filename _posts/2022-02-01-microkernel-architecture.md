@@ -4,6 +4,7 @@ description: "The microkernel architecture (also known as plugin architecture) p
 ---
 
 At my workplace, Comunin, I did some research on implementing a plugin system for our product. I thought I'd share my findings here so that anyone exploring a similar approach could benefit from them.
+
 The microkernel architecture (also known as plugin architecture) pattern consists of two types of architecture components: a core system and plug-in modules. Application logic is divided between independent plug-in modules and the basic core system.
 
 ### Core :
